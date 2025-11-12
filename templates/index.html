@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="{{ url_for('static', filename='css/estilo.css') }}" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/navegacion.css') }}">
+
+
+    <title>Menú de Ejercicios</title>
+   </head>
+<body>
+    <div class="container">
+        <h1>Selecciona un Ejercicio</h1>
+        <div class="button-container">
+            <a href="{{ url_for('ejercicio1') }}" class="button">Ejercicio 1</a>
+
+            <a href="{{ url_for('ejercicio2') }}" class="button">Ejercicio 2</a>
+        </div>
+    </div>
+</body>
+</html>
